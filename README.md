@@ -38,4 +38,7 @@ This is how it works:
 
 - `sticky(options)`: Initializer. `options` is optional.
 - `sticky('update')`: Recalculates the element's position.
- 
+
+## Requesting changes
+
+This repository does not accept pull requests. Any change, fix or improvement must be requested through an issue: [Open an issue](https://github.com/vgarcias/sticky/issues/new).
